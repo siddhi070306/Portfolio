@@ -152,10 +152,14 @@ const Contact = () => {
           {/* Premium Resume Card */}
           <div className="hub-glass-card resume-glass-card">
             <div className="resume-meta-info">
-              <div className="resume-card-title">Curriculum Vitae</div>
-              <div className="resume-card-desc">PDF • 2.4 MB • Updated May 2026</div>
+              <div className="resume-card-title">Download Resume</div>
+              <div className="resume-card-desc">PDF • Updated</div>
             </div>
-            <a href="#" className="hub-download-btn" onClick={(e) => { e.preventDefault(); alert("Resume Download Triggered!"); }}>
+            <a 
+              href="/Resume.pdf" 
+              download="Siddhi_Bhosale_Resume.pdf" 
+              className="hub-download-btn"
+            >
               <span className="dl-icon">↓</span>
               <span className="dl-text">Download CV</span>
             </a>
