@@ -28,7 +28,7 @@ const Hero = () => {
     <section id="hero">
       <div className="hero-eyebrow">Available for opportunities · Maharashtra, India</div>
       <h1 className="hero-name">Sid<em>dhi</em><br />Bhosale</h1>
-      <p className="hero-role">MERN Stack Developer & Designer — crafting full-stack experiences with purpose, precision, and a little poetry.</p>
+      <p className="hero-role">MERN Stack Developer & Designer — crafting full-stack experiences with purpose, precision ab=nd consistency</p>
       
       <div className="hero-cta">
         <a href="#projects" className="btn-primary" onClick={(e) => handleScrollTo(e, 'projects')}>
