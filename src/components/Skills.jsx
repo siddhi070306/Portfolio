@@ -27,7 +27,7 @@ const Skills = () => {
       skills: [
         { name: 'Git / GitHub', val: 90 },
         { name: 'Figma', val: 75 },
-        { name: 'ESP32 / IoT', val: 65 },
+        { name: 'Framer Motion', val: 80 },
         { name: 'PWA', val: 70 },
         { name: 'Google Auth', val: 80 }
       ]
