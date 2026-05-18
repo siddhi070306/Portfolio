@@ -6,7 +6,7 @@ const Projects = () => {
       num: '01',
       title: 'Agri Advisor',
       role: 'Backend, Lead',
-      desc: 'Architected the MERN backend engine and implemented a real-time, low-latency expert consultation chat using Socket.io. Configured scalable server logic, secure credentials handling, and progressive web caching for seamless offline use in rural agricultural zones.',
+      desc: 'Architected the MERN backend engine and implemented a real-time, low-latency expert consultation chat using Socket.io. Configured scalable server logic, secure credentials handling, and progressive web caching for seamless offline use in rural agricultural zones.Shout out to the team Vedika(socket.io),Anish(PWA),Shravani(Frontend)',
       tags: ['React', 'Node.js', 'Express', 'MongoDB', 'Socket.io', 'PWA'],
       live: 'https://agri-advisor-farm.vercel.app',
       github: 'https://github.com/siddhi070306/AgriAdvisor'
