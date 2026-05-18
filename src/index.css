@@ -1167,27 +1167,6 @@ section { padding: 8rem 4rem; max-width: 1200px; margin: 0 auto; }
     padding: 0.25rem 0.6rem;
     font-size: 0.58rem;
   }
-  
-  /* Footer mobile view */
-  #pcanvas-wrap {
-    height: 200px;
-  }
-  #footer-body {
-    flex-direction: column;
-    gap: 3rem;
-    padding: 3rem 1.5rem 2rem;
-  }
-  .f-link, .f-col-nav .f-link {
-    min-width: 0;
-    width: 100%;
-  }
-  #footer-bar {
-    padding: 1.2rem 1.5rem;
-    flex-direction: column;
-    gap: 0.8rem;
-    align-items: center;
-    text-align: center;
-  }
 }
 
 @media (max-width: 640px) {
@@ -1374,3 +1353,26 @@ section { padding: 8rem 4rem; max-width: 1200px; margin: 0 auto; }
   transition: opacity 0.6s cubic-bezier(0.23,1,0.32,1), transform 0.6s cubic-bezier(0.23,1,0.32,1);
 }
 .split-reveal.visible span { opacity: 1; transform: translateY(0); }
+
+/* ── Footer Responsiveness Override (Cascades correctly over desktop rules) ── */
+@media (max-width: 768px) {
+  #pcanvas-wrap {
+    height: 200px;
+  }
+  #footer-body {
+    flex-direction: column;
+    gap: 3rem;
+    padding: 3rem 1.5rem 2rem;
+  }
+  .f-link, .f-col-nav .f-link {
+    min-width: 0 !important;
+    width: 100% !important;
+  }
+  #footer-bar {
+    padding: 1.2rem 1.5rem;
+    flex-direction: column;
+    gap: 0.8rem;
+    align-items: center;
+    text-align: center;
+  }
+}
