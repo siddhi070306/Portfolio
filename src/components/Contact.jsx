@@ -136,7 +136,7 @@ const Contact = () => {
               <span className="pulse-dot"></span>
               <span className="status-text">Available for Q3 / Q4 2026 projects</span>
             </div>
-            <p className="availability-sub">Currently accepting select freelance inquiries, design audits, and consulting roles.</p>
+            <p className="availability-sub">Currently accepting select freelance inquiries, design, and mentorship.</p>
           </div>
 
           {/* Time and Location Glass Card */}
