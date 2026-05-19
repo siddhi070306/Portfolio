@@ -46,21 +46,21 @@ const Hero = () => {
 
       {/* SVG geometric background decoration */}
       <svg ref={decoRef} className="hero-deco" viewBox="0 0 600 800" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="300" cy="400" r="280" stroke="#c8a96e" strokeWidth="0.5" opacity="0.15" />
-        <circle cx="300" cy="400" r="200" stroke="#c8a96e" strokeWidth="0.5" opacity="0.12" />
-        <circle cx="300" cy="400" r="120" stroke="#c8a96e" strokeWidth="0.5" opacity="0.1" />
-        <line x1="20" y1="400" x2="580" y2="400" stroke="#c8a96e" strokeWidth="0.4" opacity="0.08" />
-        <line x1="300" y1="20" x2="300" y2="780" stroke="#c8a96e" strokeWidth="0.4" opacity="0.08" />
-        <line x1="102" y1="102" x2="498" y2="498" stroke="#c8a96e" strokeWidth="0.4" opacity="0.06" />
-        <line x1="498" y1="102" x2="102" y2="498" stroke="#c8a96e" strokeWidth="0.4" opacity="0.06" />
-        <rect x="100" y="100" width="400" height="600" stroke="#c8a96e" strokeWidth="0.4" opacity="0.06" />
-        <polygon points="300,120 540,480 60,480" stroke="#c8a96e" strokeWidth="0.4" fill="none" opacity="0.07" />
-        <circle cx="300" cy="400" r="6" fill="#c8a96e" opacity="0.4" />
-        <circle cx="300" cy="120" r="3" fill="#c8a96e" opacity="0.3" />
-        <circle cx="580" cy="400" r="3" fill="#c8a96e" opacity="0.3" />
-        <circle cx="20" cy="400" r="3" fill="#c8a96e" opacity="0.3" />
-        <circle cx="300" cy="680" r="3" fill="#c8a96e" opacity="0.3" />
-        <text x="340" y="395" fill="#c8a96e" opacity="0.2" fontSize="9" fontFamily="monospace" letterSpacing="2">origin</text>
+        <circle cx="300" cy="400" r="280" stroke="#c8a96e" strokeWidth="1" opacity="0.32" />
+        <circle cx="300" cy="400" r="200" stroke="#c8a96e" strokeWidth="1" opacity="0.28" />
+        <circle cx="300" cy="400" r="120" stroke="#c8a96e" strokeWidth="1" opacity="0.24" />
+        <line x1="20" y1="400" x2="580" y2="400" stroke="#c8a96e" strokeWidth="0.8" opacity="0.2" />
+        <line x1="300" y1="20" x2="300" y2="780" stroke="#c8a96e" strokeWidth="0.8" opacity="0.2" />
+        <line x1="102" y1="102" x2="498" y2="498" stroke="#c8a96e" strokeWidth="0.8" opacity="0.16" />
+        <line x1="498" y1="102" x2="102" y2="498" stroke="#c8a96e" strokeWidth="0.8" opacity="0.16" />
+        <rect x="100" y="100" width="400" height="600" stroke="#c8a96e" strokeWidth="0.8" opacity="0.16" />
+        <polygon points="300,120 540,480 60,480" stroke="#c8a96e" strokeWidth="0.8" fill="none" opacity="0.18" />
+        <circle cx="300" cy="400" r="6" fill="#c8a96e" opacity="0.75" />
+        <circle cx="300" cy="120" r="3" fill="#c8a96e" opacity="0.6" />
+        <circle cx="580" cy="400" r="3" fill="#c8a96e" opacity="0.6" />
+        <circle cx="20" cy="400" r="3" fill="#c8a96e" opacity="0.6" />
+        <circle cx="300" cy="680" r="3" fill="#c8a96e" opacity="0.6" />
+        <text x="340" y="395" fill="#c8a96e" opacity="0.5" fontSize="9" fontFamily="monospace" letterSpacing="2">origin</text>
       </svg>
     </section>
   );

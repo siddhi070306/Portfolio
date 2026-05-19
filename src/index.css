@@ -40,17 +40,19 @@ body {
   position: absolute;
   transform: translate(-50%, -50%);
   transition: width 0.2s, height 0.2s;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.4);
 }
 #cursor-ring {
   width: 36px; height: 36px;
-  border: 1.5px solid var(--accent);
+  border: 2px solid var(--accent);
   border-radius: 50%;
   position: absolute;
   transform: translate(-50%, -50%);
   transition: width 0.3s, height 0.3s, border-color 0.3s;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.3);
 }
 body.hovering #cursor-dot { width: 12px; height: 12px; }
-body.hovering #cursor-ring { width: 56px; height: 56px; border-color: var(--accent2); }
+body.hovering #cursor-ring { width: 56px; height: 56px; border-color: var(--accent2); border-width: 2px; }
 
 /* Text Inversion Hover Effects */
 .hero-name, .hero-name em, strong, em, .section-title, .section-title em {
