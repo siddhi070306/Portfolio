@@ -114,7 +114,6 @@ const Contact = () => {
     "UI/UX Interface Design",
     "Creative Interactive Frontend",
     "Performance Optimization",
-    "Technical Consulting"
   ];
 
 
