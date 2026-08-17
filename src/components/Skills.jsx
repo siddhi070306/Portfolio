@@ -5,8 +5,8 @@ const Skills = () => {
     {
       title: 'Frontend',
       skills: [
-        { name: 'React.js', val: 90 },
-        { name: 'HTML / CSS', val: 95 },
+        { name: 'React.js', val: 95 },
+        { name: 'HTML / CSS', val: 90 },
         { name: 'JavaScript', val: 88 },
         { name: 'Tailwind CSS', val: 80 },
         { name: 'Leaflet.js', val: 70 }
@@ -15,21 +15,21 @@ const Skills = () => {
     {
       title: 'Backend',
       skills: [
-        { name: 'Node.js', val: 88 },
-        { name: 'Express.js', val: 85 },
-        { name: 'MongoDB', val: 82 },
-        { name: 'Socket.IO', val: 72 },
+        { name: 'Node.js', val: 95 },
+        { name: 'Express.js', val: 92 },
+        { name: 'MongoDB', val: 90 },
+        { name: 'Socket.IO', val: 75 },
         { name: 'REST APIs', val: 90 }
       ]
     },
     {
-      title: 'Tools & Other',
+      title: 'Core & Tools',
       skills: [
+        { name: 'Java (DSA)', val: 50 },
         { name: 'Git / GitHub', val: 90 },
-        { name: 'Figma', val: 75 },
-        { name: 'Framer Motion', val: 80 },
-        { name: 'PWA', val: 70 },
-        { name: 'Google Auth', val: 80 }
+        { name: 'Postman', val: 85 },
+        { name: 'Supabase', val: 80 },
+        { name: 'Figma', val: 75 }
       ]
     }
   ];
@@ -49,10 +49,13 @@ const Skills = () => {
             <div className="skill-pills">
               {cat.skills.map((skill, sIdx) => (
                 <div key={sIdx} className="skill-pill">
-                  {skill.name}
-                  <div className="skill-bar-wrap">
-                    {/* The skill observer in App.jsx will trigger these to slide out */}
-                    <div className="skill-bar" data-w={skill.val}></div>
+                  <span>{skill.name}</span>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.8rem' }}>
+                    <span style={{ fontFamily: 'var(--font-mono, monospace)', fontSize: '0.75rem', color: 'var(--accent2)' }}>{skill.val}%</span>
+                    <div className="skill-bar-wrap">
+                      {/* The skill observer in App.jsx will trigger these to slide out */}
+                      <div className="skill-bar" data-w={skill.val}></div>
+                    </div>
                   </div>
                 </div>
               ))}
