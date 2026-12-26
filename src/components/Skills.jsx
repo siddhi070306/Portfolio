@@ -36,7 +36,7 @@ const Skills = () => {
 
   return (
     <section id="skills">
-      <div className="section-num reveal">03 — Skills</div>
+      <div className="section-num reveal">04 — Skills</div>
       <h2 className="section-title reveal reveal-delay-1">What I <em>work</em> with</h2>
       
       <div className="skills-grid">

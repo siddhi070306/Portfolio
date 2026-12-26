@@ -120,7 +120,7 @@ const Contact = () => {
 
   return (
     <section id="contact">
-      <div className="section-num reveal">04 — Collaboration Hub</div>
+      <div className="section-num reveal">05 — Collaboration Hub</div>
       <div className="section-title reveal">
         Let's create something <em>exceptional</em>.
       </div>

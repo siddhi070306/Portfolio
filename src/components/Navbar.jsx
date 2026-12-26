@@ -3,7 +3,7 @@ import React, { useEffect, useState } from 'react';
 const Navbar = () => {
   const [activeSection, setActiveSection] = useState('hero');
   const [isOpen, setIsOpen] = useState(false);
-  const sections = ['hero', 'about', 'projects', 'skills', 'contact'];
+  const sections = ['hero', 'about', 'projects', 'achievements', 'skills', 'contact'];
 
   useEffect(() => {
     const handleScroll = () => {
@@ -61,6 +61,15 @@ const Navbar = () => {
             onClick={(e) => handleNavClick(e, 'projects')}
           >
             Work
+          </a>
+        </li>
+        <li>
+          <a
+            href="#achievements"
+            className={activeSection === 'achievements' ? 'active' : ''}
+            onClick={(e) => handleNavClick(e, 'achievements')}
+          >
+            Achievements
           </a>
         </li>
         <li>

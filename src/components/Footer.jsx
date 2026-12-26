@@ -409,6 +409,10 @@ const Footer = () => {
             <span className="f-label">Work</span>
             <span className="f-arr">↑</span>
           </a>
+          <a href="#achievements" className="f-link f-nav" onClick={(e) => handleScrollTo(e, 'achievements')} data-word="ACHIEVEMENTS">
+            <span className="f-label">Achievements</span>
+            <span className="f-arr">↑</span>
+          </a>
           <a href="#skills" className="f-link f-nav" onClick={(e) => handleScrollTo(e, 'skills')} data-word="SKILLS">
             <span className="f-label">Skills</span>
             <span className="f-arr">↑</span>
