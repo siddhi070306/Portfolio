@@ -97,7 +97,7 @@ const Contact = () => {
   const faqs = [
     {
       question: "What is your typical project workflow?",
-      answer: "We start with a thorough discovery session to map requirements, followed by high-fidelity Figma concepts. Once design is finalized, I write semantic, responsive React code with fluid interactions and ensure robust deployment."
+      answer: "We start with a thorough discovery session to map requirements, data models, and architecture, followed by Figma concepts. Then I build the backend APIs, database layer, and responsive React frontend with testing and deployment."
     },
     {
       question: "Do you work with international clients?",
@@ -105,15 +105,15 @@ const Contact = () => {
     },
     {
       question: "Are you open to full-time roles?",
-      answer: "Yes, I am open to discussing full-time remote developer/designer positions or long-term contract roles that challenge my design systems and technical capabilities."
+      answer: "Yes, I am open to discussing Full-Stack Developer / SDE internships, full-time remote positions, or long-term contract roles where I can contribute across frontend, backend, AI, and scalable system design."
     }
   ];
 
   const projectTags = [
-    "Web App Development",
-    "UI/UX Interface Design",
-    "Creative Interactive Frontend",
-    "Performance Optimization",
+    "Full-Stack Web Apps",
+    "Backend & API Engineering",
+    "AI & Real-Time Systems",
+    "UI/UX & Frontend Design",
   ];
 
 
@@ -135,7 +135,7 @@ const Contact = () => {
               <span className="pulse-dot"></span>
               <span className="status-text">Available for Q3 / Q4 2026 projects</span>
             </div>
-            <p className="availability-sub">Currently accepting select freelance inquiries, design, and mentorship.</p>
+            <p className="availability-sub">Currently accepting select freelance inquiries, full-stack collaborations, and engineering internships.</p>
           </div>
 
           {/* Time and Location Glass Card */}

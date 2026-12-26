@@ -47,7 +47,7 @@ const Cursor = () => {
       document.body.classList.remove('hovering');
     };
 
-    const hoverables = document.querySelectorAll('a, button, .project-item, .ach-spotlight-media-wrap, .ach-tl-item, .skill-cat, .stat-box');
+    const hoverables = document.querySelectorAll('a, button, .project-item, .ach-spotlight-media-wrap, .ach-tl-item, .skill-cat, .stat-box, .hero-float-chip');
     hoverables.forEach(el => {
       el.addEventListener('mouseenter', handleMouseEnter);
       el.addEventListener('mouseleave', handleMouseLeave);

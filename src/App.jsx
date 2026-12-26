@@ -25,27 +25,9 @@ function App() {
 
     document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
-    // IntersectionObserver to animate skill bar percentages
-    const skillObserver = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.querySelectorAll('.skill-bar').forEach((bar) => {
-            setTimeout(() => {
-              bar.style.width = bar.getAttribute('data-w') + '%';
-            }, 200);
-          });
-        }
-      });
-    }, {
-      threshold: 0.3
-    });
-
-    document.querySelectorAll('.skill-cat').forEach(el => skillObserver.observe(el));
-
-    // Clean up observers on unmount
+    // Clean up observer on unmount
     return () => {
       revealObserver.disconnect();
-      skillObserver.disconnect();
     };
   }, []);
 

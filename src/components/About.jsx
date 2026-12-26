@@ -9,9 +9,9 @@ const About = () => {
       <div className="about-grid">
         <div>
           <div className="about-text reveal reveal-delay-2">
-            <p>I'm <strong>Siddhi Bhosale</strong>, a MERN Stack Developer and Designer from Pune, Maharashtra. I build full-stack web applications that are as thoughtful in their architecture as they are in their design.</p>
-            <p>With experience as a <strong>Team Lead </strong>, I've shipped products at hackathons and pitch competitions — from civic tech platforms . I care about building things that solve <strong>real problems for real people</strong> also i include people in them so that they work with my phase and beacome like me.</p>
-            <p>Currently pursuing engineering while actively exploring opportunities at the intersection of technology and social impact.</p>
+            <p>I'm <strong>Siddhi Bhosale</strong>, a <strong>Full-Stack Developer</strong> from Pune, Maharashtra. I design and build end-to-end web applications — from responsive React interfaces to scalable Node.js, Express, and Python/FastAPI backends, databases, and real-time systems.</p>
+            <p>With experience as a <strong>Team Lead</strong>, I've shipped products at hackathons and pitch competitions — including civic tech, healthcare AI, disaster relief, and fintech platforms. I care about building things that solve <strong>real problems for real people</strong>, bringing teammates along so everyone grows together.</p>
+            <p>Currently pursuing B.E. in Computer Science at NMIET while actively exploring full-stack engineering roles at the intersection of technology, AI, and social impact.</p>
           </div>
           
           <div className="about-stats reveal reveal-delay-3">
@@ -20,15 +20,15 @@ const About = () => {
               <div className="stat-label">Hackathons</div>
             </div>
             <div className="stat-box">
-              <div className="stat-num">3+</div>
-              <div className="stat-label">Projects Built</div>
+              <div className="stat-num">4+</div>
+              <div className="stat-label">Full-Stack Projects</div>
             </div>
             <div className="stat-box">
-              <div className="stat-num">MERN</div>
-              <div className="stat-label">Stack of Choice</div>
+              <div className="stat-num stat-num-text">Full-Stack</div>
+              <div className="stat-label">Core Focus</div>
             </div>
             <div className="stat-box">
-              <div className="stat-num">∞</div>
+              <div className="stat-num stat-num-inf">∞</div>
               <div className="stat-label">Curiosity</div>
             </div>
           </div>
@@ -41,11 +41,11 @@ const About = () => {
           </div>
           <div className="info-item">
             <div className="info-label">Education</div>
-            <div className="info-val">Engineering Student at NMIET</div>
+            <div className="info-val">B.E. Computer Science, NMIET (2028)</div>
           </div>
           <div className="info-item">
             <div className="info-label">Role</div>
-            <div className="info-val">MERN-Stack Developer · Team Lead · Backend Architect</div>
+            <div className="info-val">Full-Stack Developer · Team Lead · GDGC Web Dev Lead</div>
           </div>
           <div className="info-item">
             <div className="info-label">Languages</div>
@@ -53,11 +53,11 @@ const About = () => {
           </div>
           <div className="info-item">
             <div className="info-label">Interests</div>
-            <div className="info-val">Civic Tech · Social Impact · UI/UX Design · Problem Solving ·    </div>
+            <div className="info-val">Full-Stack Architecture · AI Systems · Civic Tech · Web3 · UI/UX</div>
           </div>
           <div className="info-item">
             <div className="info-label">Open to</div>
-            <div className="info-val">Internships · Hackathons · Freelance Projects</div>
+            <div className="info-val">Full-Stack Internships · SDE Roles · Hackathons · Freelance</div>
           </div>
         </div>
       </div>
