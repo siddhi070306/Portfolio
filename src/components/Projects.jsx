@@ -2,6 +2,7 @@ import React from 'react';
 import ashaMitraImg from '../assets/image.png';
 import nexusImg from '../assets/image copy.png';
 import agriImg from '../assets/image copy 2.png';
+import apexZenithImg from '../assets/apex-zenith.png';
 
 const Projects = () => {
   const projectsList = [
@@ -37,13 +38,13 @@ const Projects = () => {
     },
     {
       num: '04',
-      title: 'Mood Player',
-      role: 'Developer',
-      desc: 'Integrated face-api.js directly in the browser to perform real-time facial expression mapping and emotion recognition. Automatically triggers personalized mood-based playlists loaded smoothly via ImageKit CDN.',
-      tags: ['JavaScript', 'face-api.js', 'ImageKit', 'Web Audio', 'AI'],
-      live: '',
-      github: 'https://github.com/siddhi070306/mod-player',
-      image: 'https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=400&q=80'
+      title: 'Apex Zenith',
+      role: 'Full-Stack Developer',
+      desc: 'Financial event impact graph and multi-asset contagion engine that transforms live news, SEC 8-K filings, and commodity shocks into a 4-tier causal dependency graph. Validates links against FRED and Yahoo Finance market data, runs Monte Carlo volatility simulations and historical analogs, finds portfolio hedges, and includes a citation-grounded RAG assistant.',
+      tags: ['Python', 'FastAPI', 'React', 'Vite', 'Knowledge Graph', 'RAG'],
+      live: 'https://siddhi-bhosale.vercel.app/',
+      github: 'https://github.com/siddhi070306/Apex-Zenith-Fintech',
+      image: apexZenithImg
     }
   ];
 

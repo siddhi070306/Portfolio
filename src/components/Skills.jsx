@@ -25,7 +25,7 @@ const Skills = () => {
     {
       title: 'Core & Tools',
       skills: [
-        { name: 'Java (DSA)', val: 50 },
+        { name: 'C++ (DSA)', val: 50 },
         { name: 'Git / GitHub', val: 90 },
         { name: 'Postman', val: 85 },
         { name: 'Supabase', val: 80 },
